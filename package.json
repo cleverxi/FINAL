@@ -1,0 +1,19 @@
+{
+  "name": "decentralized-copyright-proof",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "contracts:compile": "npm -w contracts run compile",
+    "contracts:test": "npm -w contracts run test",
+    "contracts:node": "npm -w contracts run node",
+    "contracts:deploy:localhost": "npm -w contracts run deploy:localhost",
+    "contracts:deploy:sepolia": "npm -w contracts run deploy:sepolia",
+    "dev": "npm -w frontend run dev",
+    "build": "npm -w frontend run build",
+    "typecheck": "npm -w frontend run typecheck"
+  }
+}
+
